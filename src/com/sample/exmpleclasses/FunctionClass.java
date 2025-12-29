@@ -33,7 +33,7 @@ public class FunctionClass {
        // List<Employee> eee = filterToDesigEmp.apply(empLst);
         Function<List<Employee>,List<Employee>> increamentFilter = (empList) -> {
             for(Employee e : empList){
-                e.setSalary(e.getSalary() +1000);
+              //  e.setSalary(e.getSalary() +1000);
             }
             return empList;
         };

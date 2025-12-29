@@ -1,5 +1,6 @@
 import com.sample.beans.Employee;
 import com.sample.beans.InitializeEmployees;
+import com.sample.functional.interfaces.ArithmaticOperation;
 import com.sample.java8concept.MethodConstructorRefExecutor;
 import com.sample.exmpleclasses.*;
 import com.sample.interfaces.StaticMethodInterface;
@@ -9,6 +10,26 @@ import java.util.function.*;
 
 public class Main {
     public static void main(String[] args) {
+        System.out.println("sample");
+        List<Integer> lst = new ArrayList<>();
+        lst.add(90);
+        lst.add(11);
+        lst.add(33);
+        lst.add(2);
+        lst.add(77);
+        lst.add(88);
+
+        Collections.sort(lst,(n1,n2)->(n1<n2)?1:(n1>n2)?-1:0);
+
+        System.out.println(lst);
+
+
+
+    }/*{
+
+
+        ArithmaticOperation ao = (a,b) -> a*b;
+        System.out.println(" ====== "+ao.performOperation(1,2));
 
         //InitializeEmployees.getEmpList().stream().
         //IntFunction<String> iff = (i) -> String.valueOf(i+i);
@@ -168,5 +189,5 @@ public class Main {
         MethodConstructorRefExecutor.execute();
         System.out.println("----------Method reference concept END---------");
 
-    }
+    }*/
 }
